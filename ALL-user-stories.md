@@ -1,6 +1,7 @@
 User Stories:
 
-###1 
+### 1
+ 
 as a user, I want to be able to register a Senstone account, to personalise my experience and protect my notes from unauthorised access
 
 as a user, I want to be able to delete my Senstone account, to make sure there’s none of my data left in Senstone system.
