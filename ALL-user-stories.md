@@ -1,4 +1,5 @@
 User Stories:
+
 ###1 
 as a user, I want to be able to register a Senstone account, to personalise my experience and protect my notes from unauthorised access
 
